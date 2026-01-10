@@ -29,13 +29,13 @@ Ensure the following are installed and configured:
   aws configure
 Deployment
 1. Initialize Terraform
-terraform init
+-terraform init
 
 2. Review the plan
-terraform plan
+-terraform plan
 
 3. Apply the configuration
-terraform apply
+-terraform apply
 
 
 Confirm with yes.
