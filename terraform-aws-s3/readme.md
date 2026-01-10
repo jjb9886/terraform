@@ -24,3 +24,28 @@ Make sure the following are installed and configured:
 - **AWS credentials configured**
   ```bash
   aws configure
+Deployment
+1. Initialize Terraform
+-terraform init
+
+2. Review the plan
+-terraform plan
+
+3. Apply the configuration
+-terraform apply
+
+
+Confirm with yes.
+
+Outputs
+
+After deployment, Terraform will output:
+
+bucket_name = my-unique-s3-bucket-12345
+bucket_arn  = arn:aws:s3:::my-unique-s3-bucket-12345
+
+Cleanup
+
+To avoid unnecessary AWS charges, destroy the resources when finished:
+
+-terraform destroy
