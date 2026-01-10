@@ -27,3 +27,24 @@ Ensure the following are installed and configured:
 - **AWS credentials configured**
   ```bash
   aws configure
+Deployment
+1. Initialize Terraform
+terraform init
+
+2. Review the plan
+terraform plan
+
+3. Apply the configuration
+terraform apply
+
+
+Confirm with yes.
+
+Access WordPress
+
+After deployment, Terraform will output the website URL:
+
+website_url = http://ec2-xx-xx-xx-xx.compute.amazonaws.com
+
+
+Open the URL in a browser to complete the WordPress setup.
